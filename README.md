@@ -52,7 +52,7 @@
 | **BullEye** 🔒 | Plataforma de risco preditivo com dados de cripto on-chain + câmbio PTAX, com versão web e app Android | Python · Java · Capacitor |
 | **Zenith** 🔒 | Sistema web de gestão empresarial: estoque, vendas, clientes, financeiro, RH/folha, SPED fiscal e relatórios em PDF, com instalador para Windows e backup automático | Python · Flask · MySQL |
 | **Cheguei** 🔒 | Plataforma de entregas que conecta lojas a motoboys em tempo real: app Android, painel web administrativo, API REST e portal da loja, com notificações push e pagamentos integrados | Python · Kotlin · API REST |
-| **BMEI** 🔒 | Plataforma que conecta empresas a fornecedores (projeto de TCC): back-end com autenticação JWT, pedidos, avaliações, chat e indicadores, app Android e testes automatizados com CI | Python · FastAPI · Kotlin |
+| **BMEI** 🔒 | Plataforma que conecta empresas a fornecedores, desenvolvida a partir da proposta de um TCC sobre gestão de compras: back-end com autenticação JWT, pedidos, avaliações, chat e indicadores, app Android e testes automatizados com CI | Python · FastAPI · Kotlin |
 | **PRF Tactical Trainer** 🔒 | Simulador de questões Certo/Errado no padrão Cebraspe | HTML · JS |
 | [**Chatbot WhatsApp + Llama 3**](https://github.com/MatheusOliveira-prog/Chatbot-Whatsapp-Llama3) | Chatbot para WhatsApp integrado a um LLM (Llama 3) | JavaScript |
 
