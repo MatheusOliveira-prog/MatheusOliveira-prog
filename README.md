@@ -29,6 +29,8 @@
 
 **Dados**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -48,6 +50,7 @@
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **BullEye** 🔒 | Plataforma de risco preditivo com dados de cripto on-chain + câmbio PTAX, com versão web e app Android | Python · Java · Capacitor |
+| **Zenith** 🔒 | Sistema web de gestão empresarial: estoque, vendas, clientes, financeiro, RH/folha, SPED fiscal e relatórios em PDF, com instalador para Windows e backup automático | Python · Flask · MySQL |
 | **Cheguei** 🔒 | Plataforma de entregas que conecta lojas a motoboys em tempo real: app Android, painel web administrativo, API REST e portal da loja, com notificações push e pagamentos integrados | Python · Kotlin · API REST |
 | **PRF Tactical Trainer** 🔒 | Simulador de questões Certo/Errado no padrão Cebraspe | HTML · JS |
 | [**Chatbot WhatsApp + Llama 3**](https://github.com/MatheusOliveira-prog/Chatbot-Whatsapp-Llama3) | Chatbot para WhatsApp integrado a um LLM (Llama 3) | JavaScript |
