@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Matheus 👋</h1>
+<h1 align="center">Olá, eu sou o Matheus </h1>
 <p align="center">
   <b>Suporte de TI & Infraestrutura · Análise e Engenharia de Dados · Desenvolvimento Python</b>
 </p>
