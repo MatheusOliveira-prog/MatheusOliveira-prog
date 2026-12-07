@@ -55,8 +55,8 @@
 ### 📈 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MatheusOliveira-prog&show_icons=true&count_private=true&theme=transparent&hide_border=true&locale=pt-br" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOliveira-prog&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
+  <img height="165" src="https://streak-stats.demolab.com/?user=MatheusOliveira-prog&locale=pt_BR&theme=transparent&hide_border=true" alt="Sequência de contribuições">
+  <img height="165" src="assets/linguagens.svg" alt="Linguagens mais usadas">
 </p>
 
 ---
