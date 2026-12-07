@@ -47,11 +47,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **BullEye** 🔒 | Plataforma de risco preditivo: dados de cripto on-chain + câmbio PTAX | Python |
-| **BullEye App** 🔒 | Versão Android da plataforma BullEye | Java · Capacitor |
+| **BullEye** 🔒 | Plataforma de risco preditivo com dados de cripto on-chain + câmbio PTAX, com versão web e app Android | Python · Java · Capacitor |
 | **Cheguei** 🔒 | Plataforma de entregas que conecta lojas a motoboys em tempo real: app Android, painel web administrativo, API REST e portal da loja, com notificações push e pagamentos integrados | Python · Kotlin · API REST |
 | **PRF Tactical Trainer** 🔒 | Simulador de questões Certo/Errado no padrão Cebraspe | HTML · JS |
-| **App TCC** 🔒 | Aplicativo Android desenvolvido a partir do meu TCC | Kotlin |
 | [**Chatbot WhatsApp + Llama 3**](https://github.com/MatheusOliveira-prog/Chatbot-Whatsapp-Llama3) | Chatbot para WhatsApp integrado a um LLM (Llama 3) | JavaScript |
 
 ### 📈 Estatísticas
